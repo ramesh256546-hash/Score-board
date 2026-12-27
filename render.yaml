@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: crex-live-scoreboard
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && playwright install chromium
+    startCommand: python scraper.py
+    envVars:
+      - key: PORT
+        value: 5000
+        
