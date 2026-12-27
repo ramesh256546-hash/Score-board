@@ -1,0 +1,10 @@
+{
+  "name": "CREX Live Scoreboard",
+  "short_name": "CREX Live",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#070d1f",
+  "description": "16:9 Live Cricket Scoreboard with 1-second CREX auto-sync"
+}
